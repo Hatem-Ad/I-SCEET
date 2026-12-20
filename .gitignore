@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.so
+*.o
+.venv/
+venv/
+
+# Secrets / local config
+.env
+*.env
+
+# Runtime data (never commit)
+*.db
+*.log
+outputs/
+data/uploads/
+data/models/
+
+# Generated documents
+*.docx
+*.xlsx
+*.zip
+# ...except the committed example run outputs
+!examples/**/*.docx
+!examples/**/*.xlsx
+
+# Model weights / binaries
+*.bin
+*.pt
+
+# Editor / filesystem junk
+.fuse_hidden*
+.~lock.*#
+.DS_Store
+.ipynb_checkpoints/
